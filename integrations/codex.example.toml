@@ -1,0 +1,6 @@
+# 将占位路径替换为实际绝对路径。Linux/macOS 使用 .venv/bin/python。
+[mcp_servers.personal_knowledge]
+command = "C:/path/to/RecallWiki/.venv/Scripts/python.exe"
+args = ["-m", "personal_knowledge", "mcp", "--db", "C:/path/to/RecallWiki/data/knowledge.sqlite3"]
+startup_timeout_sec = 30
+tool_timeout_sec = 60

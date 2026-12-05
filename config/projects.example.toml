@@ -1,0 +1,5 @@
+# 项目元信息示例；当前使用 knowledge project add 注册，不自动加载本文件。
+[[projects]]
+id = "demo"
+name = "Demo"
+aliases = ["demo-project"]

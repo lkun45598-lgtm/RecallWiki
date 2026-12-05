@@ -1,0 +1,23 @@
+[project]
+name = "personal-knowledge"
+version = "0.1.0"
+description = "Shared project context with traceable sources and human-reviewed memory"
+requires-python = ">=3.11"
+dependencies = ["mcp>=2.3,<3", "fastapi", "uvicorn", "pypdf", "pydantic>=2"]
+
+[project.scripts]
+knowledge = "personal_knowledge.cli:main"
+
+[dependency-groups]
+dev = ["pytest", "httpx"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/personal_knowledge"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

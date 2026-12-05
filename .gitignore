@@ -1,0 +1,36 @@
+.venv/
+.cache/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+data/
+*.sqlite3*
+verification/private/
+
+# Build artifacts and local environments
+dist/
+build/
+.uv-cache/
+.coverage
+htmlcov/
+
+# Private workspace material and deployment records
+/AGENTS.md
+/verification/
+/docs/superpowers/
+/integrations/windows.*
+/scripts/experiments/
+/scripts/*.py
+!/scripts/verify-backup.py
+/scripts/Open-Review.ps1
+/打开知识审核.cmd
+
+# Local credentials and runtime state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+review-access.txt
+*.pid
+*.log
